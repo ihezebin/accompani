@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/icon.svg" width="88" height="88" alt="Accompani" />
+  <img src="assets/icon.webp" width="88" height="88" alt="Accompani" />
   <h1>Accompani</h1>
   <p><strong>音乐处理，也能简单顺手。</strong></p>
   <p>你的桌面音乐工具箱。<br />提取伴奏、下载音视频、处理音频、转换格式、校准歌词，常用功能一处完成。</p>
